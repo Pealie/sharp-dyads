@@ -4,7 +4,7 @@
 
 **Draft for independent specialist review**
 
-[Download the paper (PDF, 16 pages)](https://github.com/Pealie/sharp-dyads/releases/download/v1.0/Sharp_Dyads_with_Lean.pdf) · [Download the review package (ZIP)](https://github.com/Pealie/sharp-dyads/releases/download/v1.0/Sharp_Dyads_Review_with_Lean.zip)
+[Download the paper (PDF, 16 pages)](https://github.com/Pealie/sharp-dyads/releases/download/v1.0/Sharp_Dyads_with_Lean.pdf) · [Download the review package (ZIP)](https://github.com/Pealie/sharp-dyads/releases/download/v1.0/Sharp_Dyads_Review_with_Lean.zip) · [Publication page](https://pealie.github.io/sharp-dyads/)
 
 What proportion of zeros can be shown to be simple using one prime polynomial and its square? The paper studies this question on the interval $T < \gamma \le 2T$, combining a local multiplicity test with a quartic mollifier. Sections 4–7 derive the four mixed moments directly. Section 1 credits Yuanda Xu’s method and discusses his stronger cumulative bound.
 

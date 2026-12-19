@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple zeros of the Riemann zeta-function on a sharp dyadic interval under RH</title>
+  <meta name="author" content="Neil Thomson">
+  <meta name="description" content="Neil Thomson’s preprint on simple zeros of the Riemann zeta-function in sharp dyadic intervals under RH. Full paper and supporting Lean 4 files.">
+  <link rel="canonical" href="https://pealie.github.io/sharp-dyads/">
+  <link rel="alternate" type="application/pdf" title="Full text (PDF)" href="https://pealie.github.io/sharp-dyads/Sharp_Dyads_with_Lean.pdf">
+
+  <meta name="citation_title" content="Simple zeros of the Riemann zeta-function on a sharp dyadic interval under RH">
+  <meta name="citation_author" content="Neil Thomson">
+  <meta name="citation_publication_date" content="2026/12/18">
+  <meta name="citation_language" content="en">
+  <meta name="citation_abstract" content="Assuming the Riemann hypothesis, we give a lower bound of 0.7107384434511313… for the lower limiting proportion of simple zeros in T &lt; γ ≤ 2T. The test uses one prime polynomial, its square, a local multiplicity estimate and a quartic mollifier. We derive the four required mixed moments by removing a holomorphic second derivative before reflection and expanding the resulting additive character on the whole product. For the square of the mollified derivative, choosing the exponent in a shrinking interval lets us use the fixed-exponent result of Bui and Heath-Brown at both ends of the interval.">
+  <meta name="citation_keywords" content="Riemann zeta-function, simple zeros, Riemann hypothesis, sharp dyadic intervals, mollifiers, mixed moments, analytic number theory, Lean 4">
+  <meta name="citation_abstract_html_url" content="https://pealie.github.io/sharp-dyads/">
+  <meta name="citation_pdf_url" content="https://pealie.github.io/sharp-dyads/Sharp_Dyads_with_Lean.pdf">
+  <meta name="DC.title" content="Simple zeros of the Riemann zeta-function on a sharp dyadic interval under RH">
+  <meta name="DC.creator" content="Thomson, Neil">
+  <meta name="DC.issued" content="2026-12-18">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <meta name="DC.description" content="Assuming the Riemann hypothesis, we give a lower bound of 0.7107384434511313… for the lower limiting proportion of simple zeros in T &lt; γ ≤ 2T. The test uses one prime polynomial, its square, a local multiplicity estimate and a quartic mollifier. We derive the four required mixed moments by removing a holomorphic second derivative before reflection and expanding the resulting additive character on the whole product. For the square of the mollified derivative, choosing the exponent in a shrinking interval lets us use the fixed-exponent result of Bui and Heath-Brown at both ends of the interval.">
+  <meta name="DC.identifier" content="https://pealie.github.io/sharp-dyads/Sharp_Dyads_with_Lean.pdf">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Simple zeros of the Riemann zeta-function on a sharp dyadic interval under RH">
+  <meta property="og:description" content="A preprint by Neil Thomson on the proportion of simple zeros in sharp dyadic intervals under the Riemann hypothesis.">
+  <meta property="og:url" content="https://pealie.github.io/sharp-dyads/">
+  <meta property="og:site_name" content="Prime-Pair Research Programme">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://pealie.github.io/sharp-dyads/#paper",
+  "name": "Simple zeros of the Riemann zeta-function on a sharp dyadic interval under RH",
+  "headline": "Simple zeros of the Riemann zeta-function on a sharp dyadic interval under RH",
+  "author": {
+    "@type": "Person",
+    "name": "Neil Thomson",
+    "givenName": "Neil",
+    "familyName": "Thomson"
+  },
+  "dateCreated": "2026-12-13",
+  "datePublished": "2026-12-18",
+  "version": "v1.0",
+  "creativeWorkStatus": "Preprint",
+  "inLanguage": "en",
+  "abstract": "Assuming the Riemann hypothesis, we give a lower bound of 0.7107384434511313… for the lower limiting proportion of simple zeros in T \u003c γ ≤ 2T. The test uses one prime polynomial, its square, a local multiplicity estimate and a quartic mollifier. We derive the four required mixed moments by removing a holomorphic second derivative before reflection and expanding the resulting additive character on the whole product. For the square of the mollified derivative, choosing the exponent in a shrinking interval lets us use the fixed-exponent result of Bui and Heath-Brown at both ends of the interval.",
+  "keywords": [
+    "Riemann zeta-function",
+    "simple zeros",
+    "Riemann hypothesis",
+    "sharp dyadic intervals",
+    "mollifiers",
+    "mixed moments",
+    "analytic number theory",
+    "Lean 4"
+  ],
+  "isAccessibleForFree": true,
+  "url": "https://pealie.github.io/sharp-dyads/",
+  "mainEntityOfPage": "https://pealie.github.io/sharp-dyads/",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://pealie.github.io/sharp-dyads/Sharp_Dyads_with_Lean.pdf",
+    "encodingFormat": "application/pdf",
+    "contentSize": "572984 bytes"
+  }
+}
+  </script>
+  <style>
+    :root{--ink:#122f3c;--body:#233942;--muted:#526670;--accent:#0b625e;--line:#cedbd8;--paper:#fcfcf9;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",sans-serif}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--body);font:1rem/1.55 var(--sans)}
+    main,footer{width:min(66rem,90%);margin:auto}
+    a{color:var(--accent);text-underline-offset:.21em;text-decoration-thickness:1px}
+    a:hover{text-decoration-thickness:2px}
+    :focus-visible{outline:3px solid #bc6a28;outline-offset:5px}
+    h1,h2,p,pre{margin:0}
+    h1,h2{color:var(--ink);font-family:var(--serif);font-weight:400}
+    .masthead,.programme,.byline,.action,footer{display:flex;align-items:center}
+    .masthead,.action,footer{justify-content:space-between}
+    .masthead{padding:1.35rem 0;border-bottom:1px solid var(--ink);gap:1rem}
+    .programme{font:1.22rem/1.15 var(--serif);color:var(--ink);gap:.7rem}
+    .zeta{background:var(--accent);color:white;text-align:center;font:italic 1.83rem/2.13rem var(--serif);width:2.25rem;height:2.25rem;flex:none;border-radius:3px}
+    .external{display:inline-flex;align-items:center;gap:.48em;font:600 .875rem/1.4 var(--sans);text-decoration:none}
+    .external:hover{text-decoration:underline}
+    svg{display:block;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .heading{padding:2.4rem 0 1.95rem;border-bottom:1px solid var(--line)}
+    .label{font:650 .73rem/1.5 var(--sans);text-transform:uppercase;letter-spacing:.12em;color:var(--accent)}
+    .label span{margin:0 .65rem;color:#718884}
+    h1{margin:.8rem 0 1.32rem;max-width:62rem;font-size:clamp(2.3rem,4.4vw,3.38rem);line-height:1.1;letter-spacing:-.028em;text-wrap:balance}
+    .byline{flex-wrap:wrap;gap:.75rem 1.3rem}
+    .author{font:1.5rem/1.2 var(--serif);color:var(--ink)}
+    .dates{font-size:.875rem;color:var(--muted);border-left:1px solid var(--line);padding-left:1.3rem}
+    .dates span{margin:0 .36rem}
+    .layout{display:grid;grid-template-columns:minmax(0,1fr) 17.2rem;gap:1.8rem 6.5%;padding:2rem 0 3rem}
+    h2{font-size:1.7rem;line-height:1.2;letter-spacing:-.02em;margin-bottom:.72rem}
+    .abstract p{font:1.22rem/1.57 var(--serif)}
+    .math{white-space:nowrap}
+    .paper{grid-column:2;grid-row:1}
+    .action{background:var(--accent);color:white;border-radius:4px;text-decoration:none;padding:.95rem 1.1rem;font-weight:600;gap:.72rem}
+    .action:hover{background:#084a48}
+    .action span{flex:1}
+    .details{margin:.55rem 0 1.3rem;font-size:.84rem;color:var(--muted)}
+    .materials{border-top:1px solid var(--line);padding-top:1rem}
+    .materials p{color:var(--muted);font-size:.88rem;line-height:1.6;margin-top:.4rem}
+    .status,.citation{grid-column:1;min-width:0;border-top:1px solid var(--line);padding-top:1.4rem}
+    .status h2,.citation h2{font-size:1.43rem}
+    .status p,.citation p{line-height:1.65;font-size:.98rem}
+    .citation cite{font:italic 1.07rem/1.5 var(--serif)}
+    details{margin-top:.8rem}
+    summary{cursor:pointer;width:fit-content;color:var(--accent);font-weight:600;font-size:.92rem;padding:.3rem 0}
+    pre{font: .86rem/1.65 ui-monospace,monospace;background:#eef4f2;border-radius:3px;padding:1rem;margin-top:.4rem;white-space:pre-wrap;overflow-wrap:anywhere}
+    footer{border-top:1px solid var(--line);padding:1.2rem 0 2rem;color:var(--muted);font-size:.82rem;gap:1rem}
+    @media(max-width:52rem){
+      .masthead{padding:1rem 0}.heading{padding:1.65rem 0 1.35rem}
+      .programme{font-size:1.06rem}.external{font-size:.85rem}
+      .byline{display:block}.dates{border:none;padding:0;margin-top:.55rem}
+      .layout{display:flex;flex-direction:column;gap:1.4rem;padding:1.45rem 0 2.1rem}
+      .paper{display:contents}.open{order:-1;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+      .action{padding:.78rem 1rem;font-size:.92rem}.details{margin:0}
+      .abstract p{font-size:1.14rem;line-height:1.54}
+      .materials{padding-top:1.2rem}.materials .external{font-size:.97rem}
+    }
+    @media(max-width:34rem){
+      .zeta{font-size:1.54rem;line-height:1.86rem;width:1.95rem;height:1.95rem}
+      .programme{max-width:14.5rem;gap:.55rem}.wide,.dates span[aria-hidden]{display:none}
+      .label{font-size:.67rem;letter-spacing:.075em}.label span{margin:0 .35rem}
+      h1{font-size:clamp(1.82rem,7.8vw,2.45rem);margin:.65rem 0 1rem;text-wrap:pretty}
+      .dates{font-size:.81rem}.dates time{white-space:nowrap}.released{display:block}
+      .open{gap:.7rem}.action{gap:.5rem;padding:.73rem .88rem}.details{font-size:.79rem}
+      h2{font-size:1.5rem}.abstract p{font-size:1.09rem}
+      footer{flex-wrap:wrap}
+    }
+    @media print{body{background:white}main,footer{width:100%}.layout{display:block}.layout>*{margin-bottom:1rem}a{color:inherit}.action{background:none;color:inherit;padding:0;display:block}.action svg,summary,.masthead .external,footer{display:none}.status,.citation{break-inside:avoid}h1{font-size:24pt}.abstract p{font-size:12pt}}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="masthead">
+      <div class="programme"><span class="zeta" aria-hidden="true">ζ</span>Prime-Pair Research Programme</div>
+      <a class="external" href="https://github.com/Pealie/sharp-dyads"><span>GitHub<span class="wide"> repository</span></span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+    </div>
+    <article aria-labelledby="paper-title">
+      <header class="heading">
+        <p class="label">Analytic number theory<span aria-hidden="true">/</span>Preprint v1.0</p>
+        <h1 id="paper-title" class="citation_title">Simple zeros of the Riemann zeta-function on a sharp dyadic interval under RH</h1>
+        <div class="byline">
+          <p class="author citation_author">Neil Thomson</p>
+          <p class="dates">Manuscript dated <time datetime="2026-12-13">13 December 2026</time><span aria-hidden="true"> · </span><span class="released" style="margin:0">Released <time datetime="2026-12-18">18 December 2026</time></span></p>
+        </div>
+      </header>
+      <div class="layout">
+        <section class="abstract" aria-labelledby="abstract">
+          <h2 id="abstract">Abstract</h2>
+          <p>Assuming the Riemann hypothesis, we give a lower bound of 0.7107384434511313… for the lower limiting proportion of simple zeros in <span class="math"><i>T</i> &lt; <i>γ</i> ≤ 2<i>T</i></span>. The test uses one prime polynomial, its square, a local multiplicity estimate and a quartic mollifier. We derive the four required mixed moments by removing a holomorphic second derivative before reflection and expanding the resulting additive character on the whole product. For the square of the mollified derivative, choosing the exponent in a shrinking interval lets us use the fixed-exponent result of Bui and Heath-Brown at both ends of the interval.</p>
+        </section>
+        <aside class="paper" aria-label="Paper and supporting files">
+          <div class="open">
+            <a class="action" type="application/pdf" href="./Sharp_Dyads_with_Lean.pdf">
+              <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 13h6M9 17h4"/></svg>
+              <span>Read PDF</span>
+              <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20"><path d="M3 10h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <p class="details">16 pages · 560 KiB</p>
+          </div>
+          <div class="materials">
+            <a class="external" href="https://github.com/Pealie/sharp-dyads/releases/download/v1.0/Sharp_Dyads_Review_with_Lean.zip">Review package (ZIP)<svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2v10m-4-4 4 4 4-4M2 12v4h14v-4"/></svg></a>
+            <p>Manuscript source, numerical checks, Lean 4 project and build logs.</p>
+          </div>
+        </aside>
+        <section class="status">
+          <h2>Review status</h2>
+          <p>This preprint is open for independent specialist review. Pages 1–15 present the argument under the Riemann hypothesis. Page 16 summarises the Lean 4 formalisation. The formal deduction also assumes two moment estimates whose proofs in Lean remain open.</p>
+        </section>
+        <section class="citation" id="citation">
+          <h2>Cite this preprint</h2>
+          <p>Thomson, N. (2026). <cite>Simple zeros of the Riemann zeta-function on a sharp dyadic interval under RH</cite> [Preprint, v1.0]. Prime-Pair Research Programme. <a href="https://github.com/Pealie/sharp-dyads/releases/tag/v1.0">GitHub release v1.0</a>.</p>
+          <details>
+            <summary>BibTeX</summary>
+            <pre><code>@unpublished{Thomson2026SharpDyads,
+  author  = {Thomson, Neil},
+  title   = {Simple zeros of the {Riemann} zeta-function on a sharp dyadic interval under {RH}},
+  year    = {2026},
+  version = {v1.0},
+  note    = {Preprint, {Prime-Pair Research Programme}. Manuscript dated 13 December. {GitHub} repository {Pealie/sharp-dyads}, release v1.0, 18 December},
+  url     = {https://github.com/Pealie/sharp-dyads/releases/tag/v1.0}
+}</code></pre>
+          </details>
+        </section>
+      </div>
+    </article>
+  </main>
+  <footer><span>Sharp Dyads · v1.0</span><a href="https://github.com/Pealie/sharp-dyads/issues">Discuss the paper on GitHub</a></footer>
+</body>
+</html>

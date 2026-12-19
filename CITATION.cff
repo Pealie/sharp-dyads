@@ -1,0 +1,36 @@
+cff-version: "1.2.0"
+message: >-
+  Cite Neil Thomson's preprint below for the mathematical argument.
+  The accompanying code supports a partial Lean 4 formalisation and numerical checks.
+type: software
+title: "Sharp Dyads review package with Lean 4 and numerical checks"
+authors:
+  - family-names: "Thomson"
+    given-names: "Neil"
+version: "v1.0"
+date-released: "2026-12-18"
+commit: "c1ab8efa9225f23d4555c6bb7df368ac3bf9bc23"
+repository-code: "https://github.com/Pealie/sharp-dyads"
+repository-artifact: "https://github.com/Pealie/sharp-dyads/releases/download/v1.0/Sharp_Dyads_Review_with_Lean.zip"
+url: "https://github.com/Pealie/sharp-dyads/releases/tag/v1.0"
+preferred-citation:
+  type: unpublished
+  status: preprint
+  authors:
+    - family-names: "Thomson"
+      given-names: "Neil"
+  title: "Simple zeros of the Riemann zeta-function on a sharp dyadic interval under RH"
+  version: "v1.0"
+  year: 2026
+  month: 12
+  date-released: "2026-12-18"
+  url: "https://github.com/Pealie/sharp-dyads/releases/tag/v1.0"
+  identifiers:
+    - type: url
+      value: "https://github.com/Pealie/sharp-dyads/blob/c1ab8efa9225f23d4555c6bb7df368ac3bf9bc23/Sharp_Dyads_with_Lean.pdf"
+      description: "Public PDF at the v1.0 release commit"
+  notes: >-
+    Prime-Pair Research Programme. Preprint dated 13 December 2026,
+    released on GitHub on 18 December 2026. Pages 1–15 contain the paper.
+    Page 16 summarises the partial Lean 4 formalisation.
+    Independent specialist review remains open.
